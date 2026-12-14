@@ -1,0 +1,5 @@
+# Rust / Cargo build output across all projects in this repository
+target/
+
+# rustfmt backup files
+**/*.rs.bk
